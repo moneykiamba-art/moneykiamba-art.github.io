@@ -2,66 +2,71 @@
 <html>
 <head>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>viccus | Football Portfolio</title>
+<title>viccus | Ultimate Team</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
-body{background:#062b16;color:white}
-nav{display:flex;justify-content:space-between;padding:18px;background:#041f10;position:sticky;top:0;z-index:10}
-nav b{color:#00ff66;font-size:24px}
-nav a{color:white;text-decoration:none;margin-left:14px;font-weight:bold}
-.pitch{position:relative;text-align:center;padding:70px 20px;background:repeating-linear-gradient(90deg,#0a7a35 0 60px,#096b2e 60px 120px);overflow:hidden}
-.pitch:before{content:"";position:absolute;width:320px;height:320px;border:4px solid rgba(255,255,255,.7);border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%)}
-.pitch:after{content:"";position:absolute;width:4px;height:100%;background:rgba(255,255,255,.7);left:50%;top:0}
-.ball{font-size:70px;position:relative;z-index:2;animation:bounce 1.2s infinite}
-@keyframes bounce{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-25px) rotate(180deg)}}
-h1{font-size:55px;position:relative;z-index:2;text-shadow:3px 3px #000}
-.tag{position:relative;z-index:2;font-weight:bold;background:#00000088;display:inline-block;padding:8px 16px;border-radius:20px;margin-top:10px}
-.btn{position:relative;z-index:2;display:inline-block;margin-top:25px;background:#ffcc00;color:black;padding:15px 32px;border-radius:30px;text-decoration:none;font-weight:bold;box-shadow:0 5px 0 #b38f00}
-.section{padding:20px;max-width:800px;margin:auto}
-.card{background:linear-gradient(145deg,#111,#1e1e1e);border:2px solid #00ff66;border-radius:22px;padding:25px;margin:22px 0;box-shadow:0 0 25px #00ff6644}
-.card h2{color:#00ff66;margin-bottom:15px}
-.player{background:linear-gradient(160deg,#f7d774,#b8860b,#f7d774);color:#201600;text-align:center}
-.rating{font-size:55px;font-weight:bold}
-.pos{font-size:24px;font-weight:bold}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:20px;font-weight:bold;margin-top:18px;text-align:left}
-.skill{background:#333;border-radius:20px;overflow:hidden;margin:8px 0 16px}
-.bar{height:14px;background:linear-gradient(90deg,#00ff66,#ffcc00)}
+body{background:radial-gradient(circle at top,#3a2c00,#000 55%);color:white;min-height:100vh}
+nav{display:flex;justify-content:space-between;padding:18px 22px;background:#000000cc;border-bottom:1px solid #d4af37;position:sticky;top:0;z-index:10}
+nav b{color:#f7d774;font-size:24px;letter-spacing:2px}
+nav a{color:#eee;text-decoration:none;margin-left:16px;font-weight:bold}
+.hero{text-align:center;padding:45px 20px 20px}
+.hero small{color:#d4af37;letter-spacing:4px;font-weight:bold}
+.hero h1{font-size:52px;margin:10px 0;background:linear-gradient(90deg,#fff2b2,#d4af37,#fff2b2);-webkit-background-clip:text;color:transparent}
+.hero p{color:#ccc}
+.player{width:320px;max-width:92vw;margin:35px auto;padding:28px 24px;text-align:center;color:#1d1500;background:linear-gradient(155deg,#fff0a6,#d4af37 35%,#8a6508 60%,#f7d774);clip-path:polygon(12% 0,88% 0,100% 12%,100% 82%,50% 100%,0 82%,0 12%);box-shadow:0 0 60px #d4af37;animation:float 3s infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.top{display:flex;justify-content:space-between;align-items:start}
+.rating{font-size:58px;font-weight:900;line-height:1}
+.pos{font-size:24px;font-weight:900}
+.flag{font-size:38px}
+.face{font-size:95px;margin:8px 0;text-shadow:0 5px 15px #0006}
+.name{font-size:36px;font-weight:900;letter-spacing:3px;border-top:2px solid #1d150055;border-bottom:2px solid #1d150055;padding:8px 0}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:9px 28px;text-align:left;font-size:21px;font-weight:900;margin-top:16px}
+.btn{display:inline-block;background:linear-gradient(90deg,#f7d774,#d4af37);color:black;padding:15px 34px;border-radius:30px;text-decoration:none;font-weight:900;box-shadow:0 0 25px #d4af3788}
+.section{padding:20px;max-width:850px;margin:auto}
+.card{background:linear-gradient(145deg,#171717,#050505);border:1px solid #d4af37;border-radius:22px;padding:26px;margin:22px 0;box-shadow:0 0 30px #d4af3722}
+.card h2{color:#f7d774;margin-bottom:14px;letter-spacing:1px}
+.skill{background:#2a2a2a;border-radius:20px;overflow:hidden;margin:8px 0 16px}
+.bar{height:14px;background:linear-gradient(90deg,#8a6508,#f7d774,#fff2b2)}
 .projects{display:grid;grid-template-columns:1fr 1fr;gap:15px}
-.project{background:#0d3d21;border:1px solid #00ff66;padding:20px;border-radius:18px;text-align:center}
-.project span{font-size:38px}
-footer{text-align:center;padding:30px;color:#aaa}
+.project{background:#111;border:1px solid #d4af3766;padding:22px 15px;border-radius:18px;text-align:center}
+.project span{font-size:40px}
+.project h3{color:#f7d774;margin:10px 0 5px}
+footer{text-align:center;padding:32px;color:#888}
 </style>
 </head>
 <body>
-<nav><b>⚽ viccus</b><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a></div></nav>
+<nav><b>VICCUS</b><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a></div></nav>
 
-<div class="pitch">
-<div class="ball">⚽</div>
+<div class="hero">
+<small>ULTIMATE TEAM • ICON</small>
 <h1>viccus</h1>
-<p class="tag">🏴‍☠️ Not lucky. Just smart.</p><br>
-<a class="btn" href="#projects">▶ KICK OFF</a>
+<p>Not lucky. Just smart. 🏴‍☠️</p>
+
+<div class="player">
+<div class="top"><div><div class="rating">99</div><div class="pos">ST</div></div><div class="flag">🇰🇪</div></div>
+<div class="face">🏴‍☠️</div>
+<div class="name">VICCUS</div>
+<div class="stats">
+<div>99 PAC</div><div>97 SHO</div>
+<div>95 PAS</div><div>98 DRI</div>
+<div>90 DEF</div><div>99 COD</div>
+</div>
+</div>
+<a class="btn" href="#projects">OPEN MY PROJECTS</a>
 </div>
 
 <div class="section">
-<div class="card player">
-<div class="rating">99</div><div class="pos">ST • KENYA 🇰🇪</div>
-<h2 style="color:#201600;font-size:34px">viccus</h2>
-<div class="stats">
-<div>99 PAC ⚡</div><div>97 SHO 🎯</div>
-<div>95 PAS 🎩</div><div>98 DRI 🔥</div>
-<div>90 DEF 🛡️</div><div>99 COD 💻</div>
-</div></div>
+<div class="card" id="about"><h2>👤 ABOUT ME</h2><p>I'm viccus, Medusa Junior. Python developer building real projects from my phone. Football, memes, KU life and code. I create my own chances.</p></div>
 
-<div class="card" id="about"><h2>👤 About Me</h2><p>I'm viccus, Medusa Junior. I build Python projects and websites from my phone. Football, memes, KU life and coding. I don't wait for luck, I create chances like a striker.</p></div>
-
-<div class="card" id="skills"><h2>⚡ My Skills</h2>
+<div class="card" id="skills"><h2>⚡ PLAYER ATTRIBUTES</h2>
 <p>🐍 Python</p><div class="skill"><div class="bar" style="width:70%"></div></div>
 <p>🌐 HTML</p><div class="skill"><div class="bar" style="width:85%"></div></div>
 <p>🎨 CSS</p><div class="skill"><div class="bar" style="width:75%"></div></div>
-<p>⚽ Football IQ</p><div class="skill"><div class="bar" style="width:99%"></div></div>
+<p>🧠 Problem Solving</p><div class="skill"><div class="bar" style="width:92%"></div></div>
 </div>
 
-<div class="card" id="projects"><h2>🏆 My Projects</h2>
+<div class="card" id="projects"><h2>🏆 MY PROJECTS</h2>
 <div class="projects">
 <div class="project"><span>🏎️</span><h3>Speed Converter</h3><p>km/h to m/s</p></div>
 <div class="project"><span>🧮</span><h3>Calculator</h3><p>Python calculator</p></div>
@@ -69,6 +74,6 @@ footer{text-align:center;padding:30px;color:#aaa}
 <div class="project"><span>🎮</span><h3>Guess Game</h3><p>Coming soon</p></div>
 </div></div>
 </div>
-<footer>© 2026 viccus • Built from my phone 📱</footer>
+<footer>© 2026 viccus • Ultimate Team Edition</footer>
 </body>
 </html>
