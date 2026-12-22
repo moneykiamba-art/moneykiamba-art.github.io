@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>viccus | Football Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+body{background:#062b16;color:white}
+nav{display:flex;justify-content:space-between;padding:18px;background:#041f10;position:sticky;top:0;z-index:10}
+nav b{color:#00ff66;font-size:24px}
+nav a{color:white;text-decoration:none;margin-left:14px;font-weight:bold}
+.pitch{position:relative;text-align:center;padding:70px 20px;background:repeating-linear-gradient(90deg,#0a7a35 0 60px,#096b2e 60px 120px);overflow:hidden}
+.pitch:before{content:"";position:absolute;width:320px;height:320px;border:4px solid rgba(255,255,255,.7);border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%)}
+.pitch:after{content:"";position:absolute;width:4px;height:100%;background:rgba(255,255,255,.7);left:50%;top:0}
+.ball{font-size:70px;position:relative;z-index:2;animation:bounce 1.2s infinite}
+@keyframes bounce{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-25px) rotate(180deg)}}
+h1{font-size:55px;position:relative;z-index:2;text-shadow:3px 3px #000}
+.tag{position:relative;z-index:2;font-weight:bold;background:#00000088;display:inline-block;padding:8px 16px;border-radius:20px;margin-top:10px}
+.btn{position:relative;z-index:2;display:inline-block;margin-top:25px;background:#ffcc00;color:black;padding:15px 32px;border-radius:30px;text-decoration:none;font-weight:bold;box-shadow:0 5px 0 #b38f00}
+.section{padding:20px;max-width:800px;margin:auto}
+.card{background:linear-gradient(145deg,#111,#1e1e1e);border:2px solid #00ff66;border-radius:22px;padding:25px;margin:22px 0;box-shadow:0 0 25px #00ff6644}
+.card h2{color:#00ff66;margin-bottom:15px}
+.player{background:linear-gradient(160deg,#f7d774,#b8860b,#f7d774);color:#201600;text-align:center}
+.rating{font-size:55px;font-weight:bold}
+.pos{font-size:24px;font-weight:bold}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:20px;font-weight:bold;margin-top:18px;text-align:left}
+.skill{background:#333;border-radius:20px;overflow:hidden;margin:8px 0 16px}
+.bar{height:14px;background:linear-gradient(90deg,#00ff66,#ffcc00)}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.project{background:#0d3d21;border:1px solid #00ff66;padding:20px;border-radius:18px;text-align:center}
+.project span{font-size:38px}
+footer{text-align:center;padding:30px;color:#aaa}
+</style>
+</head>
+<body>
+<nav><b>⚽ viccus</b><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a></div></nav>
+
+<div class="pitch">
+<div class="ball">⚽</div>
+<h1>viccus</h1>
+<p class="tag">🏴‍☠️ Not lucky. Just smart.</p><br>
+<a class="btn" href="#projects">▶ KICK OFF</a>
+</div>
+
+<div class="section">
+<div class="card player">
+<div class="rating">99</div><div class="pos">ST • KENYA 🇰🇪</div>
+<h2 style="color:#201600;font-size:34px">viccus</h2>
+<div class="stats">
+<div>99 PAC ⚡</div><div>97 SHO 🎯</div>
+<div>95 PAS 🎩</div><div>98 DRI 🔥</div>
+<div>90 DEF 🛡️</div><div>99 COD 💻</div>
+</div></div>
+
+<div class="card" id="about"><h2>👤 About Me</h2><p>I'm viccus, Medusa Junior. I build Python projects and websites from my phone. Football, memes, KU life and coding. I don't wait for luck, I create chances like a striker.</p></div>
+
+<div class="card" id="skills"><h2>⚡ My Skills</h2>
+<p>🐍 Python</p><div class="skill"><div class="bar" style="width:70%"></div></div>
+<p>🌐 HTML</p><div class="skill"><div class="bar" style="width:85%"></div></div>
+<p>🎨 CSS</p><div class="skill"><div class="bar" style="width:75%"></div></div>
+<p>⚽ Football IQ</p><div class="skill"><div class="bar" style="width:99%"></div></div>
+</div>
+
+<div class="card" id="projects"><h2>🏆 My Projects</h2>
+<div class="projects">
+<div class="project"><span>🏎️</span><h3>Speed Converter</h3><p>km/h to m/s</p></div>
+<div class="project"><span>🧮</span><h3>Calculator</h3><p>Python calculator</p></div>
+<div class="project"><span>💰</span><h3>Betting Payout</h3><p>Odds calculator</p></div>
+<div class="project"><span>🎮</span><h3>Guess Game</h3><p>Coming soon</p></div>
+</div></div>
+</div>
+<footer>© 2026 viccus • Built from my phone 📱</footer>
+</body>
+</html>
